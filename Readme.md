@@ -1,3 +1,1 @@
-# Smart Web Project
-ณัฐณกร วงศ์เครือ
-สิงหนาท โมทารัตน์
+# Final Project 2026
